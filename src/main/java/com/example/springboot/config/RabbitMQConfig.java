@@ -40,4 +40,7 @@ public class RabbitMQConfig {
                 .with(routingKey);
     }
 
+    //ConnectionFactory
+    //RabbitTemplate
+    //RabbitAdmin
 }
